@@ -1,0 +1,143 @@
+{
+	"info": {
+		"_postman_id": "8e998341-c2ed-44c3-8455-3d2996072914",
+		"name": "phone",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "18986235",
+		"_collection_link": "https://apicalidadfttg.postman.co/workspace/calidad-ftth~0e4c6151-05ec-4fa8-925a-99192f88e250/collection/18986235-8e998341-c2ed-44c3-8455-3d2996072914?action=share&source=collection_link&creator=18986235"
+	},
+	"item": [
+		{
+			"name": "created",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"idPhone\": \"\",\r\n    \"databaseUser\": \"USER\",\r\n    \"bookshop\": \"PBA\",\r\n    \"division\": \"DIVI\",\r\n    \"subaddress\": \"DIVII\",\r\n    \"area\": \"AREA\",\r\n    \"originTerminal\": \"TERI\",\r\n    \"destinationTerminal\": \"TERII\",\r\n    \"namePon\": \"PON\",\r\n    \"equipmentPon\": \"PON\",\r\n    \"technology\": \"TECH\",\r\n    \"applicant\": \"FCO\",\r\n    \"attendedMail\": \"COLIN\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "localhost:8090/api/phone/v1/phones"
+			},
+			"response": []
+		},
+		{
+			"name": "Upload file",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "multipart/form-data",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/C:/Users/dell/Documents/RCA/Queries/Red Nacional Última Milla/Postman/cat_mig_fo_sistemas/File.xlsx"
+						}
+					]
+				},
+				"url": "localhost:8090/api/phone/v1/upload"
+			},
+			"response": []
+		},
+		{
+			"name": "index",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "localhost:8090/api/phone/v1/phones"
+			},
+			"response": []
+		},
+		{
+			"name": "find by id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "localhost:8090/api/phone/v1/phones/123456781"
+			},
+			"response": []
+		},
+		{
+			"name": "created csv",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json; charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json; charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"idPhone\": \"{{idPhone}}\",\r\n  \"databaseUser\": \"{{databaseUser}}\",\r\n  \"bookshop\": \"{{bookshop}}\",\r\n  \"division\": \"{{division}}\",\r\n  \"subaddress\": \"{{subaddress}}\",\r\n  \"area\": \"{{area}}\",\r\n  \"originTerminal\": \"{{originTerminal}}\",\r\n  \"destinationTerminal\": \"{{destinationTerminal}}\",\r\n  \"namePon\": \"{{namePon}}\",\r\n  \"equipmentPon\": \"{{equipmentPon}}\",\r\n  \"technology\": \"{{technology}}\",\r\n  \"applicant\": \"{{applicant}}\",\r\n  \"attendedMail\": \"{{attendedMail}}\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "localhost:8090/api/phone/v1/phones"
+			},
+			"response": []
+		},
+		{
+			"name": "index IPv4",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "",
+						"value": "",
+						"type": "text"
+					}
+				],
+				"url": "http://192.168.0.219:8090/api/phone/v1/phones"
+			},
+			"response": []
+		},
+		{
+			"name": "update",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"area\": \"POTOSI\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "localhost:8090/api/phone/v1/phones/4448410165"
+			},
+			"response": []
+		},
+		{
+			"name": "delete by id",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": "localhost:8090/api/phone/v1/phones/123456781"
+			},
+			"response": []
+		}
+	]
+}

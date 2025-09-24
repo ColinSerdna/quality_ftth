@@ -1,0 +1,70 @@
+﻿<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+
+    <title>Calidad FO</title>
+    <link
+      href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300|Sonsie+One"
+      rel="stylesheet"
+      type="text/css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Activación fibra óptica</h1>
+    </header>
+	
+    <nav>
+      <ul>
+	  
+	<form action="http://127.0.0.1:8090/api/phone/v1/upload" method="post" enctype="multipart/form-data">
+	
+	<label for="attendedMail">Seleccione su usuario</label>
+	<select id="attendedMail" name="attendedMail">
+		<option value="v_oid"></option>
+		<option value="BO">Bo</option>
+		<option value="CU">Cu</option>
+		<option value="GO">Go</option>
+		<option value="CA">Colin Andres</option>
+	</select>
+		</br>
+		</br>
+	<input type="file" name="file" accept=".xlsx"></input>
+	<button type="submit">Agregar archivo</button>
+	
+	</form>
+		</br>
+		</br>
+	<h2>Consulta de estatus por id('s):</h2>
+	<h3>Consulta 1:</h3>
+	<form id="uploadForm1" action="http://127.0.0.1:8090/api/query/v1/upload-vw-03" method="post" enctype="multipart/form-data">
+		<input type="file" name="file" accept=".xlsx"></input>
+		<button type="submit">Agregar archivo</button>
+		<div id="file1" class="mt-4"></div>
+	</form>
+
+	<h3>Consulta 2:</h3>
+	<form id="uploadForm2" action="http://127.0.0.1:8090/api/query/v1/upload-vw-04" method="post" enctype="multipart/form-data">
+		<input type="file" name="file" accept=".xlsx"></input>
+		<button type="submit">Agregar archivo</button>
+		<div id="file2" class="mt-4"></div>
+	</form>
+	
+	<h3>Consulta 3:</h3>
+	<form id="uploadForm3" action="http://127.0.0.1:8090/api/query/v1/upload-vw-03-04" method="post" enctype="multipart/form-data">
+		<input type="file" name="file" accept=".xlsx"></input>
+		<button type="submit">Agregar archivo</button>
+		<div id="file3" class="mt-4"></div>
+	</form>
+		
+      </ul>
+    </nav>
+
+    <footer>
+      <p>©RCA</p>
+    </footer>
+
+	<script src="main.js"></script>
+  </body>
+</html>
